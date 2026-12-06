@@ -2,6 +2,8 @@
 
 An offline peer-to-peer **Digital ID Card & 433 MHz LoRa Communicator** built with an **ESP32**, **ILI9341 240×320 TFT display** (portrait mode), **RA-02 (`SX1278`) LoRa transceiver**, and **3-button navigation**.
 
+![ESP32 LoRa Digital ID Badge 240x320 Portrait UI](docs/ui_preview.png)
+
 ## Features
 - **Portrait Digital ID Badge (`240×320`)**: Displays organization, badge number, initials avatar, name, role, blood group, node ID, deterministic visual badge pattern, live status toggle (`AVAIL` / `BUSY` / `SOS!`), and one-click SOS alert.
 - **LoRa Comms (`433 MHz`)**: Send quick replies (`OK / COPY`, `MEET ME`, `NEED HELP`), compose custom messages via a 3-button on-screen keyboard (`A–Z`, `0–9`, punctuation), or send/receive messages over USB Serial (`115200` baud).
